@@ -70,16 +70,15 @@ driver.findElement(By.xpath("//*[text()='Java']")).click();
 driver.findElement(By.xpath("//*[text()='Selenium']")).click();
 driver.findElement(By.xpath("//*[text()='TestNG']")).click();
 
-
+Thread.sleep(1000);
 
 driver.findElement(By.xpath("//div[@role='listbox']")).click();
 
-
+Thread.sleep(1000);
 
 driver.findElement(By.xpath("(//span[text()='Ms'])[2]")).click();
-              
       
-        
+        Thread.sleep(2000);
 
         LocalDate targetDate = LocalDate.now().minusDays(7);
 
@@ -92,6 +91,8 @@ driver.findElement(By.xpath("(//span[text()='Ms'])[2]")).click();
 
     List<WebElement> time = driver.findElements(By.xpath("//input[@type='number']"));        time.get(0).sendKeys("07");
         time.get(1).sendKeys("30");
+               Thread.sleep(2000);
+
 
     WebElement sbnbtn = driver.findElement(By.xpath("//span[text()=\"Submit\"]"));
     sbnbtn.click();
